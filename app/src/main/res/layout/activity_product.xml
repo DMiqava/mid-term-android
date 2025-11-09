@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ProductActivity">
+
+    <androidx.core.widget.NestedScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:backgroundTint="@color/background"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="100dp">
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_search"
+            android:layout_width="266dp"
+            android:layout_height="45dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="60dp"
+            android:layout_marginEnd="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp"
+            app:layout_constraintEnd_toStartOf="@id/btn_cart_icon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:layout_width="266dp"
+                android:layout_height="45dp"
+                android:layout_marginEnd="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/ic_search" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/poppins_light"
+                    android:text="search"
+                    android:textColor="@color/placeholder" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <ImageButton
+            android:id="@+id/btn_cart_icon"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/ic_shop_with_background"
+            android:padding="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/card_search"
+            app:layout_constraintBottom_toBottomOf="@id/card_search" />
+
+        <ImageView
+            android:id="@+id/iv_product_image"
+            android:layout_width="312dp"
+            android:layout_height="196dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="41dp"
+            android:layout_marginEnd="41dp"
+            android:padding="10dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/oil"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintTop_toBottomOf="@id/card_search"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tv_tag_official"
+            android:layout_width="125dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="58dp"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/poppins_light"
+            android:text="official store"
+            android:textAlignment="textStart"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            app:backgroundTint="@color/orange"
+            app:cornerRadius="6dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_product_image" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tv_tag_delivery"
+            android:layout_width="125dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/poppins_light"
+            android:text="free delivery"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            app:backgroundTint="@color/delivery"
+            app:cornerRadius="6dp"
+            app:layout_constraintStart_toEndOf="@id/tv_tag_official"
+            app:layout_constraintTop_toTopOf="@id/tv_tag_official" />
+
+        <TextView
+            android:id="@+id/tv_product_description"
+            android:layout_width="297dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="49dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginEnd="39dp"
+            android:fontFamily="@font/poppins"
+            android:text="Discusses The Factors That Make A Logo Successful By Analyzing The Research, Brainstorming, Sketching, And Stylistic Experiments That Led To Its Development"
+            android:textColor="@color/description"
+            android:textSize="13sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.305"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_tag_official" />
+
+        <TextView
+            android:id="@+id/tv_current_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="57dp"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/poppins"
+            android:text="120$"
+            android:textColor="@android:color/black"
+            android:textSize="19sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_product_description" />
+
+        <TextView
+            android:id="@+id/tv_original_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginBottom="15dp"
+            android:fontFamily="@font/poppins"
+            android:text="149$"
+            android:textStyle="italic"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/ll_offers_section"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/tv_current_price" />
+
+        <LinearLayout
+            android:id="@+id/ll_offers_section"
+            android:layout_width="327dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="16dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_current_price">
+
+            <TextView
+                android:layout_width="327dp"
+                android:layout_height="43dp"
+                android:background="@drawable/rounded_textview"
+                android:fontFamily="@font/poppins"
+                android:padding="12dp"
+                android:text="Offers"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                android:gravity="center_vertical" />
+
+
+            <LinearLayout
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="40dp"
+                android:padding="12dp"
+                android:background="@drawable/rounded_options">
+
+                <TextView
+                    style="@style/OfferItemStyle"
+                    android:text="Various Installment Options" />
+
+                <TextView
+                    style="@style/OfferItemStyle"
+                    android:text="Monthly Installment" />
+
+                <TextView
+                    style="@style/OfferItemStyle"
+                    android:text="Jumia Birthday" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/ll_bottom_actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:padding="16dp"
+        android:backgroundTint="@color/background"
+        android:elevation="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_add_to_cart_unique"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:text="Add To Cart"
+            app:cornerRadius="6dp"
+            android:fontFamily="@font/poppins"
+            android:backgroundTint="@android:color/holo_orange_dark"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintEnd_toStartOf="@id/btn_call"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btn_call"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_marginEnd="8dp"
+            android:src="@drawable/ic_call"
+            android:backgroundTint="@color/background"
+            app:layout_constraintEnd_toStartOf="@id/btn_home"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btn_home"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/ic_home"
+            android:layout_marginEnd="23dp"
+            android:backgroundTint="@color/background"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

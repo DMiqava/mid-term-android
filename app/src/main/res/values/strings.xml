@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="striked_price"><![CDATA[$149]]></string>
+</resources>

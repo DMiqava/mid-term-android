@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFE"
+    tools:context=".StartingActivity">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins_bold"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="32dp"
+        android:text="Cart"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_cart_icon"
+        android:layout_width="69dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="150dp"
+        android:src="@drawable/ic_shopping_cart"
+        android:contentDescription="Shopping Cart Icon"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title" />
+
+    <!-- Using a drawable for the orange cart icon for better visual fidelity -->
+    <!-- Note: You'll need to add an 'ic_shopping_cart_orange.xml' drawable or similar icon asset -->
+
+    <TextView
+        android:id="@+id/tv_description"
+        android:layout_width="311dp"
+        android:layout_height="92dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="42dp"
+        android:gravity="start"
+        android:fontFamily="@font/poppins"
+        android:text="Discusses The Factors That Make A Logo Successful By Analyzing The Research, Brainstorming, Sketching, And Stylistic Experiments That Led To Its Development"
+        android:textColor="@color/graytext"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@+id/btn_start_shopping"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_cart_icon"
+        app:layout_constraintVertical_bias="0.024" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_start_shopping"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:fontFamily="@font/poppins_light"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="501dp"
+        android:backgroundTint="#FF9800"
+        android:text="Start Shopping"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme (usually AppTheme or similar) -->
+    <style name="Theme.Ecom" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!--
+    OfferItemStyle: Applies consistent styling for the text views in the 'Offers' section.
+    It includes color, padding, and the icon on the left (the arrow).
+    -->
+    <style name="OfferItemStyle" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:drawableStart">@drawable/ic__arrow_left</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/poppins</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="OptionsItemStyle" parent="Widget.AppCompat.TextView">
+        <item name="android:radius">6dp</item>
+    </style>
+
+    <style name="RoundedImageView" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">6dp</item> <!-- adjust as needed -->
+    </style>
+
+</resources>
